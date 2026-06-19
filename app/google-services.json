@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955451162351",
+    "project_id": "tution-update1",
+    "storage_bucket": "tution-update1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955451162351:android:9128656134d1f2afea651a",
+        "android_client_info": {
+          "package_name": "com.example.tutionclasses"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYlZvNM6BZQADt2Q4UkiSRvaGvGaEFb74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
